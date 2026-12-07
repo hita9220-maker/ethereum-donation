@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethereum Donations</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f5fa;
+  padding: 40px 15px;
+  color: #333;
+  margin: 0;
+}
+.container {
+  max-width: 560px;
+  margin: 30px auto;
+  background: white;
+  padding: 35px 22px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+h1 {
+  color: #635bff;
+}
+p {
+  line-height: 1.8;
+}
+.address {
+  word-break: break-all;
+  background: #f0f0f5;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+button {
+  background: #635bff;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background: #5148df;
+}
+.note {
+  font-size: 13px;
+  color: #666;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Support Us with Ethereum</h1>
+
+<p>
+Thank you for visiting our donation page.
+If you would like to support our project,
+you can send a voluntary donation in Ethereum (ETH).
+</p>
+
+<h2>ETH Donation Address</h2>
+
+<p class="address" id="wallet">
+0x00417b0699Ee253a8a1ddef8A20328f9BAe2B0D6
+</p>
+
+<button onclick="copyAddress()">
+Copy Wallet Address
+</button>
+
+<p id="message"></p>
+
+<p>
+Every contribution is greatly appreciated.
+Thank you for your kindness and support!
+</p>
+
+<p class="note">
+Please send ETH only through the Ethereum network.
+Always verify the wallet address before sending.
+Cryptocurrency transactions are generally irreversible.
+</p>
+
+</div>
+
+<script>
+function copyAddress() {
+  const address =
+    document.getElementById("wallet").innerText.trim();
+
+  navigator.clipboard.writeText(address)
+    .then(() => {
+      document.getElementById("message").innerText =
+        "Wallet address copied!";
+    })
+    .catch(() => {
+      document.getElementById("message").innerText =
+        "Please copy the wallet address manually.";
+    });
+}
+</script>
+
+</body>
+</html>
